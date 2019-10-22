@@ -40,8 +40,12 @@ Congrats you're now set up and ready to go
 
 TODO
 
+See: https://www.webucator.com/how-to/how-install-nodejs-on-mac.cfm
+
 ### Linux 
 
 TODO
+
+See: https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/
 
 
