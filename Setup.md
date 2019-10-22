@@ -3,6 +3,8 @@
 ## Opperating Systems
 
 * [Windows](#Windows)
+* [Mac](#Mac)
+* [Linux](#Linux)
 
 ### Windows
 
