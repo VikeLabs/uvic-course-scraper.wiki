@@ -1,6 +1,6 @@
 # How to set up the scrapper development environment
 
-## Opperating Systems
+## Operating Systems
 
 * [Windows](#Windows)
 * [Mac](#Mac)
